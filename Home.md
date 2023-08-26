@@ -1,0 +1,1 @@
+Welcome to the Petari wiki! Here is where you can find information about the decompilation itself, the compiler, and the methods used to decompile.

@@ -3,10 +3,10 @@ _Super Mario Galaxy 1_ divides it's code into several libraries. All of the libr
 | Library | Description |
 | -------- | ------- |
 | Animation |  |
-| AreaObj |  |
+| AreaObj | Contains every Area Object in the game. |
 | AudioLib |  |
-| Boss |  |
-| Camera |  |
+| Boss | Contains every Boss in the game.  |
+| Camera | Contains every Camera type in the game. |
 | Demo |  |
 | Effect |  |
 | Enemy |  |
